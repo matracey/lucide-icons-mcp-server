@@ -5603,6 +5603,28 @@
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M12.409 13.017A5 5 0 0 1 22 15c0 3.866-4 7-9 7-4.077 0-8.153-.82-10.371-2.462-.426-.316-.631-.832-.62-1.362C2.118 12.723 2.627 2 10 2a3 3 0 0 1 3 3 2 2 0 0 1-2 2c-1.105 0-1.64-.444-2-1\" />\n  <path d=\"M15 14a5 5 0 0 0-7.584 2\" />\n  <path d=\"M9.964 6.825C8.019 7.977 9.5 13 8 15\" />\n</svg>\n"
   },
   {
+    "name": "BigWave",
+    "slug": "big-wave",
+    "categories": [
+      "weather",
+      "nature"
+    ],
+    "tags": [
+      "tsunami",
+      "water",
+      "sea",
+      "ocean",
+      "surf",
+      "swell",
+      "tide",
+      "coast",
+      "flood",
+      "disaster",
+      "hazard"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M2 14c.6.5 1.2 1 2.5 1 .633 0 1.106-.128 1.5-.32\" />\n  <path d=\"M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1\" />\n  <path d=\"M2 7.383C4.583 5.313 6.397 3 10 3c1.984 0 3.63 1.083 3.946 2.504.06.27-.17.496-.446.496a1 1 0 1 0 0 9c3 0 3-2 6-2 1.3 0 1.9.5 2.5 1\" />\n</svg>\n"
+  },
+  {
     "name": "Binary",
     "slug": "binary",
     "categories": [
@@ -13889,6 +13911,81 @@
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <path d=\"M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8\" />\n  <path d=\"M12 18V6\" />\n</svg>\n"
   },
   {
+    "name": "CircleDollarSignOff",
+    "slug": "circle-dollar-sign-off",
+    "categories": [
+      "finance"
+    ],
+    "tags": [
+      "currency",
+      "money",
+      "cash",
+      "banknote",
+      "funds",
+      "finance",
+      "payment",
+      "balance",
+      "transaction",
+      "bill",
+      "invoice",
+      "receipt",
+      "fee",
+      "subscription",
+      "price",
+      "cost",
+      "amount",
+      "revenue",
+      "income",
+      "expense",
+      "banking",
+      "exchange",
+      "financial",
+      "economy",
+      "pricing",
+      "prices",
+      "monetization",
+      "marketing",
+      "off",
+      "disable",
+      "hide",
+      "restricted",
+      "turn off",
+      "block",
+      "/",
+      "cancel",
+      "cancelled",
+      "disabled",
+      "inactive",
+      "unavailable",
+      "deactivated",
+      "slash",
+      "blocked",
+      "ban",
+      "prohibited",
+      "forbidden",
+      "disallowed",
+      "hidden",
+      "invisible",
+      "strikethrough",
+      "crossed out",
+      "diagonal line",
+      "remove",
+      "exit",
+      "symbol",
+      "zero",
+      "record",
+      "shape",
+      "wallet",
+      "frozen",
+      "withdrawal",
+      "limit",
+      "premium",
+      "free",
+      "no cost"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M12 18v-2\" />\n  <path d=\"M12 6.344V6\" />\n  <path d=\"M15.414 15.414A2 2 0 0 1 14 16H8\" />\n  <path d=\"M16 8h-2.344\" />\n  <path d=\"M19.071 19.071A1 1 0 0 1 4.93 4.93\" />\n  <path d=\"m2 2 20 20\" />\n  <path d=\"M8.357 2.687a10 10 0 0 1 12.956 12.956\" />\n  <path d=\"M8.586 8.586A2 2 0 0 0 10 12h2\" />\n</svg>\n"
+  },
+  {
     "name": "CircleDot",
     "slug": "circle-dot",
     "categories": [
@@ -15341,6 +15438,52 @@
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <circle cx=\"12\" cy=\"12\" r=\"6\" />\n</svg>\n"
   },
   {
+    "name": "CircleSmallOff",
+    "slug": "circle-small-off",
+    "categories": [
+      "shapes",
+      "development"
+    ],
+    "tags": [
+      "shape",
+      "bullet",
+      "gender",
+      "genderless",
+      "off",
+      "disable",
+      "hide",
+      "restricted",
+      "turn off",
+      "block",
+      "/",
+      "cancel",
+      "cancelled",
+      "disabled",
+      "inactive",
+      "unavailable",
+      "deactivated",
+      "slash",
+      "blocked",
+      "ban",
+      "prohibited",
+      "forbidden",
+      "disallowed",
+      "hidden",
+      "invisible",
+      "strikethrough",
+      "crossed out",
+      "diagonal line",
+      "dot",
+      "point",
+      "node",
+      "breakpoint",
+      "toggle",
+      "mute",
+      "diameter"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M11.666 6.01A6 6 0 0 1 18 12\" />\n  <path d=\"M16.243 16.243a6 6 0 0 1-8.486-8.486\" />\n  <path d=\"m2 2 20 20\" />\n</svg>\n"
+  },
+  {
     "name": "CircleSpeedLines",
     "slug": "circle-speed-lines",
     "categories": [
@@ -15520,6 +15663,36 @@
       "multiplication"
     ],
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <path d=\"m15 9-6 6\" />\n  <path d=\"m9 9 6 6\" />\n</svg>\n"
+  },
+  {
+    "name": "CirclesSmall",
+    "slug": "circles-small",
+    "categories": [
+      "shapes",
+      "development"
+    ],
+    "tags": [
+      "shape",
+      "coins",
+      "cash",
+      "money",
+      "bullet",
+      "dot",
+      "point",
+      "node",
+      "breakpoint",
+      "collection",
+      "composition",
+      "tokens",
+      "merge",
+      "group",
+      "overlap",
+      "intersection",
+      "venn",
+      "diagram",
+      "multiple"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M13.563 18.896a6 6 0 1 1-8.459-8.459\" />\n  <circle cx=\"15\" cy=\"9\" r=\"6\" />\n</svg>\n"
   },
   {
     "name": "CircuitBoard",
@@ -16624,6 +16797,67 @@
       "added"
     ],
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M12 6v6l3.644 1.822\" />\n  <path d=\"M16 19h6\" />\n  <path d=\"M19 16v6\" />\n  <path d=\"M21.92 13.267a10 10 0 1 0-8.653 8.653\" />\n</svg>\n"
+  },
+  {
+    "name": "ClockX",
+    "slug": "clock-x",
+    "categories": [
+      "time"
+    ],
+    "tags": [
+      "clock",
+      "time",
+      "hour",
+      "minute",
+      "second",
+      "timestamp",
+      "timer",
+      "duration",
+      "interval",
+      "frequency",
+      "schedule",
+      "deadline",
+      "pending",
+      "delayed",
+      "watch",
+      "history",
+      "alarm",
+      "x",
+      "remove",
+      "delete",
+      "cancel",
+      "clear",
+      "close",
+      "discard",
+      "dismiss",
+      "erase",
+      "abort",
+      "reject",
+      "canceled",
+      "cancelled",
+      "cancellation",
+      "cross",
+      "times",
+      "ex",
+      "×",
+      "deny",
+      "decline",
+      "refuse",
+      "disabled",
+      "failed",
+      "unavailable",
+      "error",
+      "expire",
+      "expired",
+      "expiry",
+      "expiration",
+      "timeout",
+      "timed out",
+      "invalid",
+      "session",
+      "reservation"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M12 6v6l3.034 1.517\" />\n  <path d=\"M13 21.95A10 10 0 1 1 21.95 13\" />\n  <path d=\"m17 17 5 5\" />\n  <path d=\"m22 17-5 5\" />\n</svg>\n"
   },
   {
     "name": "ClosedCaption",
@@ -20573,6 +20807,31 @@
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M15.4 15.63a7.875 6 135 1 1 6.23-6.23 4.5 3.43 135 0 0-6.23 6.23\" />\n  <path d=\"m8.29 12.71-2.6 2.6a2.5 2.5 0 1 0-1.65 4.65A2.5 2.5 0 1 0 8.7 18.3l2.59-2.59\" />\n</svg>\n"
   },
   {
+    "name": "Duck",
+    "slug": "duck",
+    "categories": [
+      "animals",
+      "development"
+    ],
+    "tags": [
+      "waterfowl",
+      "quack",
+      "feather",
+      "swan",
+      "mallard",
+      "duvet",
+      "nature",
+      "ducky",
+      "rubber duck",
+      "wildlife",
+      "animal",
+      "bird",
+      "fowl",
+      "avian"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M14 7.5h.01\" />\n  <path d=\"M17.744 6H20a2 2 0 0 1 0 4h-2.758\" />\n  <path d=\"M9 18H7a5 5 0 0 1-5-5 1 1 0 0 1 1-1h7.5a.5.5 0 0 0 .3-.9 4.5 4.5 0 1 1 5.117.197A4.75 4.75 0 0 1 20 16a8 6 0 0 1-15.87 1.1\" />\n</svg>\n"
+  },
+  {
     "name": "Dumbbell",
     "slug": "dumbbell",
     "categories": [
@@ -23861,6 +24120,29 @@
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M12 6v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834a.25.25 0 0 0 .406-.195V6\" />\n  <path d=\"M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z\" />\n</svg>\n"
   },
   {
+    "name": "FolderBox",
+    "slug": "folder-box",
+    "categories": [
+      "files",
+      "design",
+      "development"
+    ],
+    "tags": [
+      "directory",
+      "cube",
+      "3d",
+      "model",
+      "asset",
+      "object",
+      "package",
+      "archive",
+      "isometric",
+      "cad",
+      "blueprint"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M8.25 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v.95\" />\n  <path d=\"M12.264 13.752 17 16.5l4.737-2.748\" />\n  <path d=\"M12.995 13.014a2 2 0 0 0-.995 1.73v3.516a2 2 0 0 0 .996 1.73l3 1.74a2 2 0 0 0 2.008 0l3-1.74A2 2 0 0 0 22 18.26v-3.517a2 2 0 0 0-.995-1.73l-3-1.742a2 2 0 0 0-1.892-.064z\" />\n  <path d=\"M17 16.5V22\" />\n</svg>\n"
+  },
+  {
     "name": "FolderCheck",
     "slug": "folder-check",
     "categories": [
@@ -26990,6 +27272,24 @@
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9\" />\n  <path d=\"m18 15 4-4\" />\n  <path d=\"m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5\" />\n</svg>\n"
   },
   {
+    "name": "HammerBallPeen",
+    "slug": "hammer-ball-peen",
+    "categories": [
+      "tools"
+    ],
+    "tags": [
+      "hammer",
+      "mallet",
+      "bumping",
+      "bodywork",
+      "auto",
+      "repair",
+      "machinist",
+      "metalwork"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"m13 14-3-3\" />\n  <path d=\"m18 15 4-4\" />\n  <path d=\"m21.5 11.5-2.207-2.207A1 1 0 0 1 19 8.586V8a4 4 0 0 0-4-4h-.586a1 1 0 0 1-.707-.293l-1.086-1.086a1 1 0 1 0-3 3l1.086 1.086a1 1 0 0 1 .293.707v2.172a1 1 0 0 1-.293.707l-8.086 8.086a1 1 0 0 0 3 3.002l9.027-9.028a1.205 1.205 0 0 1 1.704 0L18.5 14.5\" />\n</svg>\n"
+  },
+  {
     "name": "Hand",
     "slug": "hand",
     "categories": [
@@ -28442,6 +28742,32 @@
       "automation"
     ],
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M10.584 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.527l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10.001v.583\" />\n  <path d=\"M14 12h-4a1 1 0 0 0-1 1v8\" />\n  <path d=\"m14.305 19.53.923-.382\" />\n  <path d=\"m15.229 16.852-.924-.383\" />\n  <path d=\"m16.852 15.228-.383-.923\" />\n  <path d=\"m16.852 20.773-.383.924\" />\n  <path d=\"m19.148 15.228.383-.923\" />\n  <path d=\"m19.53 21.697-.382-.924\" />\n  <path d=\"m20.773 16.852.922-.383\" />\n  <path d=\"m20.773 19.148.922.383\" />\n  <circle cx=\"18\" cy=\"18\" r=\"3\" />\n</svg>\n"
+  },
+  {
+    "name": "HouseCrackGround",
+    "slug": "house-crack-ground",
+    "categories": [
+      "buildings",
+      "nature"
+    ],
+    "tags": [
+      "home",
+      "living",
+      "building",
+      "residence",
+      "architecture",
+      "homepage",
+      "earthquake",
+      "quake",
+      "seismic",
+      "tremor",
+      "disaster",
+      "hazard",
+      "damage",
+      "fracture",
+      "insurance"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"m12 16-2.766 1.76a.5.5 0 0 0-.067.793l1.625 1.464a.5.5 0 0 1-.051.784L9 22\" />\n  <path d=\"m12.961 16.32 1.215-4.534a1 1 0 0 0-.709-1.228l-1.936-.52a1 1 0 0 0-1.227.71l-1.15 4.303\" />\n  <path d=\"M17.084 17.34a2 2 0 0 1-1.158-.032\" />\n  <path d=\"m18.213 17.033 1.851-6.914a1.6 1.6 0 0 0-.232-1.331L15.657 2.68a1.6 1.6 0 0 0-2.002-.538l-6.667 3.2a1.6 1.6 0 0 0-.865 1.036L3.816 15\" />\n  <path d=\"M2 15h6.838a1 1 0 0 1 .316.051l6.772 2.257a2 2 0 0 0 1.158.033L22 16\" />\n</svg>\n"
   },
   {
     "name": "HouseHeart",
@@ -36613,27 +36939,67 @@
     "name": "Mountain",
     "slug": "mountain",
     "categories": [
-      "nature"
+      "nature",
+      "travel",
+      "sports"
     ],
     "tags": [
       "climb",
       "hike",
-      "rock"
+      "rock",
+      "peak",
+      "summit",
+      "terrain",
+      "elevation",
+      "altitude",
+      "landscape",
+      "outdoors",
+      "wilderness",
+      "hiking",
+      "trekking",
+      "mountaineering",
+      "alpine",
+      "ridge",
+      "cliff"
     ],
-    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"m8 3 4 8 5-5 5 15H2z\" />\n</svg>\n"
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M9.895 2.553a1 1 0 0 0-1.777-.021l-.061.135-6 17A1 1 0 0 0 3 21h18a1 1 0 0 0 .942-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z\" />\n</svg>\n"
   },
   {
     "name": "MountainSnow",
     "slug": "mountain-snow",
     "categories": [
-      "nature"
+      "nature",
+      "travel",
+      "sports"
     ],
     "tags": [
-      "alpine",
       "climb",
-      "snow"
+      "hike",
+      "rock",
+      "peak",
+      "summit",
+      "terrain",
+      "elevation",
+      "altitude",
+      "landscape",
+      "outdoors",
+      "wilderness",
+      "hiking",
+      "trekking",
+      "mountaineering",
+      "alpine",
+      "ridge",
+      "cliff",
+      "winter",
+      "ice",
+      "glacier",
+      "ski",
+      "skiing",
+      "snowboarding",
+      "resort",
+      "cold"
     ],
-    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"m8 3 4 8 5-5 5 15H2z\" />\n  <path d=\"M4.14 15.08q3.93-2.355 7.86.42c2.74 1.94 5.49 2 8.23.19\" />\n</svg>\n"
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"m4.557 12.585 3.161 3.1a1 1 0 0 0 1.475-.082l1.835-2.248a1 1 0 0 1 1.49-.068l1.407 1.438a1 1 0 0 0 1.347.076l3.821-3.114\" />\n  <path d=\"M9.895 2.553a1 1 0 0 0-1.777-.021l-.06.135-6 17A1 1 0 0 0 3.001 21h18a1 1 0 0 0 .941-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z\" />\n</svg>\n"
   },
   {
     "name": "Mouse",
@@ -45830,6 +46196,50 @@
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" />\n</svg>\n"
   },
   {
+    "name": "ShieldArrowRightEnter",
+    "slug": "shield-arrow-right-enter",
+    "categories": [
+      "security",
+      "connectivity",
+      "account"
+    ],
+    "tags": [
+      "shield",
+      "privacy",
+      "safeguard",
+      "security",
+      "cybersecurity",
+      "secure",
+      "safety",
+      "protection",
+      "protected",
+      "guard",
+      "guardian",
+      "defense",
+      "defence",
+      "defender",
+      "prevention",
+      "in",
+      "inside",
+      "inwards",
+      "input",
+      "incoming",
+      "import",
+      "insert",
+      "entry",
+      "entrance",
+      "ingress",
+      "private endpoint",
+      "private link",
+      "secure access",
+      "zero trust",
+      "inbound",
+      "firewall",
+      "sign in"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M4 12h8\" />\n  <path d=\"M4 8V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1v7c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01c-3.231-1.116-6.06-2.868-7.17-5.927\" />\n  <path d=\"m9 15 3-3-3-3\" />\n</svg>\n"
+  },
+  {
     "name": "ShieldBan",
     "slug": "shield-ban",
     "categories": [
@@ -54303,6 +54713,31 @@
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M14 14v2\" />\n  <path d=\"M14 20v2\" />\n  <path d=\"M14 2v2\" />\n  <path d=\"M14 8v2\" />\n  <path d=\"M2 15h8\" />\n  <path d=\"M2 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H2\" />\n  <path d=\"M2 9h8\" />\n  <path d=\"M22 15h-4\" />\n  <path d=\"M22 3h-2a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h2\" />\n  <path d=\"M22 9h-4\" />\n  <path d=\"M5 3v18\" />\n</svg>\n"
   },
   {
+    "name": "TableDictionary",
+    "slug": "table-dictionary",
+    "categories": [
+      "text",
+      "files",
+      "development"
+    ],
+    "tags": [
+      "spreadsheet",
+      "grid",
+      "csv",
+      "xls",
+      "xlsx",
+      "excel",
+      "lookup",
+      "key-value",
+      "vocabulary",
+      "taxonomy",
+      "glossary",
+      "lexicon",
+      "mapping"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M3 15h18\" />\n  <path d=\"M3 9h18\" />\n  <path d=\"M9 3v18\" />\n  <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" />\n</svg>\n"
+  },
+  {
     "name": "TableOfContents",
     "slug": "table-of-contents",
     "categories": [
@@ -56797,6 +57232,30 @@
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2\" />\n  <path d=\"M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2\" />\n  <path d=\"M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3\" />\n  <path d=\"M4 22h16\" />\n  <path d=\"M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z\" />\n  <path d=\"M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3\" />\n</svg>\n"
   },
   {
+    "name": "Trowel",
+    "slug": "trowel",
+    "categories": [
+      "tools"
+    ],
+    "tags": [
+      "masonry",
+      "mortar",
+      "bricklaying",
+      "builder",
+      "construction",
+      "tool",
+      "hand tool",
+      "bricklayer",
+      "brick",
+      "cement",
+      "plaster",
+      "plastering",
+      "pointing",
+      "concrete"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M11.612 6.64A1.414 1.414 0 0 0 11 9l6 6a1.414 1.414 0 0 0 2.36-.612l2.602-9.113a1 1 0 0 0-1.237-1.237z\" />\n  <path d=\"M5.627 19.373a1 1 0 0 1-3-3l2.746-2.746a1 1 0 0 1 3 3z\" />\n  <path d=\"M8.379 13.621 9 13a1.414 1.414 0 0 1 2 0 1.414 1.414 0 0 0 2 0l3-3\" />\n</svg>\n"
+  },
+  {
     "name": "Truck",
     "slug": "truck",
     "categories": [
@@ -57763,6 +58222,62 @@
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" />\n  <circle cx=\"9\" cy=\"7\" r=\"4\" />\n  <line x1=\"19\" x2=\"19\" y1=\"8\" y2=\"14\" />\n  <line x1=\"22\" x2=\"16\" y1=\"11\" y2=\"11\" />\n</svg>\n"
   },
   {
+    "name": "UserQuestionMark",
+    "slug": "user-question-mark",
+    "categories": [
+      "account"
+    ],
+    "tags": [
+      "user",
+      "people",
+      "identity",
+      "individual",
+      "personal",
+      "person",
+      "account",
+      "contact",
+      "profile",
+      "member",
+      "client",
+      "participant",
+      "guest",
+      "customer",
+      "username",
+      "help",
+      "assistance",
+      "support",
+      "guide",
+      "tutorial",
+      "manual",
+      "faq",
+      "hint",
+      "query",
+      "unknown",
+      "unidentified",
+      "unspecified",
+      "uncertain",
+      "unsure",
+      "doubt",
+      "undetermined",
+      "missing",
+      "to be determined",
+      "mystery",
+      "question",
+      "question mark",
+      "?",
+      "quiz",
+      "inquiry",
+      "enquiry",
+      "ask",
+      "punctuation",
+      "symbol",
+      "anonymous",
+      "unverified",
+      "verification"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M13.15 15H8a4 4 0 0 0-4 4v2\" />\n  <path d=\"M18.988 21h.01\" />\n  <path d=\"M19 17.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1\" />\n  <circle cx=\"11\" cy=\"7\" r=\"4\" />\n</svg>\n"
+  },
+  {
     "name": "UserRound",
     "slug": "user-round",
     "categories": [
@@ -58232,6 +58747,62 @@
       "invitation"
     ],
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M2 21a8 8 0 0 1 13.292-6\" />\n  <circle cx=\"10\" cy=\"8\" r=\"5\" />\n  <path d=\"M19 16v6\" />\n  <path d=\"M22 19h-6\" />\n</svg>\n"
+  },
+  {
+    "name": "UserRoundQuestionMark",
+    "slug": "user-round-question-mark",
+    "categories": [
+      "account"
+    ],
+    "tags": [
+      "user",
+      "people",
+      "identity",
+      "individual",
+      "personal",
+      "person",
+      "account",
+      "contact",
+      "profile",
+      "member",
+      "client",
+      "participant",
+      "guest",
+      "customer",
+      "username",
+      "help",
+      "assistance",
+      "support",
+      "guide",
+      "tutorial",
+      "manual",
+      "faq",
+      "hint",
+      "query",
+      "unknown",
+      "unidentified",
+      "unspecified",
+      "uncertain",
+      "unsure",
+      "doubt",
+      "undetermined",
+      "missing",
+      "to be determined",
+      "mystery",
+      "question",
+      "question mark",
+      "?",
+      "quiz",
+      "inquiry",
+      "enquiry",
+      "ask",
+      "punctuation",
+      "symbol",
+      "anonymous",
+      "unverified",
+      "verification"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M19.99 21H20\" />\n  <path d=\"M20 17.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1\" />\n  <path d=\"M3 21a8 8 0 0 1 11.021-7.408\" />\n  <circle cx=\"11\" cy=\"8\" r=\"5\" />\n</svg>\n"
   },
   {
     "name": "UserRoundSearch",
@@ -59297,6 +59868,28 @@
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <circle cx=\"6\" cy=\"12\" r=\"4\" />\n  <circle cx=\"18\" cy=\"12\" r=\"4\" />\n  <line x1=\"6\" x2=\"18\" y1=\"16\" y2=\"16\" />\n</svg>\n"
   },
   {
+    "name": "Volcano",
+    "slug": "volcano",
+    "categories": [
+      "nature",
+      "weather",
+      "travel"
+    ],
+    "tags": [
+      "eruption",
+      "lava",
+      "magma",
+      "ash",
+      "crater",
+      "mountain",
+      "geology",
+      "disaster",
+      "hazard",
+      "nature"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M12 5V2\" />\n  <path d=\"M19 3a3 3 0 0 0-2.83 2\" />\n  <path d=\"M2 22c1.817-2.18 3.378-4.49 4.551-7a24.6 24.6 0 0 0 1.794-5.316.856.856 0 0 1 1.26-.566l.88.472a3 3 0 0 0 3.03 0l.878-.47a.856.856 0 0 1 1.261.565A25 25 0 0 0 17.942 16c1.104 2.127 2.485 4.112 4.058 6\" />\n  <path d=\"M5 3a3 3 0 0 1 2.83 2\" />\n  <path d=\"M6.551 15H9a2 2 0 0 1 2 2v1a2 2 0 0 0 4 0v-1a1 1 0 0 1 1-1h1.942\" />\n</svg>\n"
+  },
+  {
     "name": "Volleyball",
     "slug": "volleyball",
     "categories": [
@@ -59593,6 +60186,30 @@
       "selection"
     ],
     "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72\" />\n  <path d=\"m14 7 3 3\" />\n  <path d=\"M5 6v4\" />\n  <path d=\"M19 14v4\" />\n  <path d=\"M10 2v2\" />\n  <path d=\"M7 8H3\" />\n  <path d=\"M21 16h-4\" />\n  <path d=\"M11 3H9\" />\n</svg>\n"
+  },
+  {
+    "name": "Wardrobe",
+    "slug": "wardrobe",
+    "categories": [
+      "home",
+      "shopping"
+    ],
+    "tags": [
+      "armoire",
+      "bedroom",
+      "cabinet",
+      "closet",
+      "clothes",
+      "clothing",
+      "apparel",
+      "cupboard",
+      "dresser",
+      "drawer",
+      "shelves",
+      "furniture",
+      "storage"
+    ],
+    "svgContent": "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  <path d=\"M12 2v14\" />\n  <path d=\"M16 9h.01\" />\n  <path d=\"M20 16H4\" />\n  <path d=\"M20 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18\" />\n  <path d=\"M4 20h16\" />\n  <path d=\"M8 9h.01\" />\n</svg>\n"
   },
   {
     "name": "Warehouse",
